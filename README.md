@@ -25,8 +25,15 @@ These are my current learning goals, and I'll share projects here as I build the
 
 [**GitHub profile README**](https://github.com/FreecomHu/FreecomHu) — my introduction, learning interests, and contact information.
 
+## Portfolio and projects
+
+- [Live portfolio](https://freecomhu-pig65-portfolio.freecomhyk.workers.dev/) — responsive site designed in Figma and deployed on Cloudflare Workers.
+- [Portfolio source](https://github.com/FreecomHu/cloudflare-workers-lab/tree/main/portfolio)
+- [Reading List REST API](https://github.com/FreecomHu/reading-list-api) — a Hono, Drizzle, and PostgreSQL learning project.
+
 ## Get in touch
 
+- **LinkedIn:** [linkedin.com/in/yikanghu2026](https://www.linkedin.com/in/yikanghu2026/)
 - **Email:** [freecomhyk@outlook.com](mailto:freecomhyk@outlook.com)
 - **GitHub:** [@FreecomHu](https://github.com/FreecomHu)
 
