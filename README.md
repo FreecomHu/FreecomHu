@@ -29,7 +29,7 @@ These are my current learning goals, and I'll share projects here as I build the
 
 - [Live portfolio](https://freecomhu-pig65-portfolio.freecomhyk.workers.dev/) — responsive site designed in Figma and deployed on Cloudflare Workers.
 - [Portfolio source](https://github.com/FreecomHu/cloudflare-workers-lab/tree/main/portfolio)
-- [Reading List REST API](https://github.com/FreecomHu/reading-list-api) — a Hono, Drizzle, and PostgreSQL learning project.
+- [Reading List REST API](https://github.com/FreecomHu/cloudflare-workers-lab/tree/main/reading-list) — a Hono, Drizzle, and PostgreSQL learning project.
 
 ## Get in touch
 
